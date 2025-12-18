@@ -1,0 +1,69 @@
+
+    :root{
+      --page-bg: #021526;         
+      --text: #00eaffda;          
+      --card-bg: rgba(255,255,255,0.03);
+      --muted: rgba(255,255,255,0.55);
+      --radius:12px;
+      font-family: sans-serif;
+    }
+    body{
+      margin:0;
+      background:#021526;
+      color:#00eaffda;
+    
+    }
+
+    header{
+      margin-bottom:22px;
+    }
+
+    .brand{
+      display:flex;
+      gap:14px;
+      align-items:center;
+    }
+    .logo{
+      width:64px;
+      height:64px;
+      border-radius:12px;
+      background: linear-gradient(135deg, rgba(0,234,255,0.18), rgba(0,234,255,0.06));    
+      display:grid;
+      place-items:center;
+      font-weight:700;
+      font-size:1.25rem;
+      border:1px solid rgba(0,234,255,0.12);
+       box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+    }
+
+    h1{margin:0; font-size:1.6rem;}
+    .lead{color:var(--muted);margin-top:6px;font-size:0.95rem}
+
+    .card{
+      background:#021526;
+      border:1px solid rgba(255,255,255,0.04) ;
+      padding:18px;
+      border-radius:12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.45);
+      margin-top:14px;
+    }
+
+    h2{color:#00eaffda; margin-top:0}
+    p, li { color:var(--muted); }
+    ul{ padding-left:1.2rem; }
+    strong{ color:#ffffffae; font-weight:700; }
+
+    footer{
+      margin-top:22px;
+      text-align:center;
+      color:var(--muted);
+      font-size:0.9rem; 
+    }
+
+    
+     @media(max-width:720px)
+    {
+      body{padding:18px}
+      .card{padding:14px}
+    }
+  

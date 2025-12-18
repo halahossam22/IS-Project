@@ -1,0 +1,173 @@
+body{
+    background-color: #021526;
+    font-family: sans-serif;
+    
+}
+
+.title{
+    color: #00eaff;
+    font-size: 35px;
+    font-family: sans-serif;
+    font-weight:700;
+}
+.inner-title{
+    color: #00eaff;
+    font-size: 25px;
+    font-family: sans-serif;
+    font-weight:700;
+}
+.introduction{
+    color:#d9d8d8;
+    font-size:20px;
+    font-family:sans-serif;
+    border:2px solid #00eaff;
+    border-radius:15px;
+    box-shadow: 0 0 10px #00eaff;
+    padding:10px;
+    margin:auto;
+}
+.intro_spcified{
+    color:#ffffff;
+    font-size:22px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.toggle_box1{
+    font-family: sans-serif;
+    color:#d9d8d8;
+    font-size:20px;
+    border: 2px solid #00eaff;
+    border-radius: 15px;
+    box-shadow: 0 0 7px #00eaff;
+    padding: 5px 10px;
+    margin:auto;
+    width:100%;
+    position:relative;
+    box-sizing: border-box;
+}
+/*creates clickable header*/
+.toggle-header{
+    cursor:pointer;
+    position:relative;
+    width:100%;
+    box-sizing: border-box; /*Includes padding + border inside the width (prevents overflow issues).*/
+    
+    
+}
+/*creates the arrow icon */
+.toggle-header .arrow{
+    position:absolute;  /* position the arrow manually */
+    /*move the arrow 10 px from the top of the header and 10 px from the right*/
+    top:10px;
+    right:10px;
+    /*define the arrow size */
+    width:10px;
+    height:10px;
+    
+    border-right:2px solid #00eaff;  /*draw the right side of the arrow*/
+    border-bottom:2px solid #00eaff;/*draw the left side of the arrow*/
+    transform:rotate(45deg);        /**/
+    transition: 0.3s;
+}
+
+.titles{
+    font-size:20px;
+    font-family:sans-serif;
+}
+/*controls the arrow when the toggle box is checked*/
+#topic1:checked ~ .toggle-header .arrow {
+    transform:rotate(225deg);  /*when the arrow is clicked rotate it by 225deg*/
+    transition: 0.3s;      /*smooth rotation animation*/
+}
+
+/*content visibility*/
+#topic1 ~ .content {
+    font-family: sans-serif;
+    color:  #ffffff;
+    display: none;   /*hidden by default */
+}
+/*shows the content box when the toggle box is checked*/
+#topic1:checked ~ .content {
+    font-family: sans-serif;
+    color:#ffffff;
+    display: block;    /*displays the content of the toggle box*/
+}
+#topic2:checked ~ .toggle-header .arrow {
+    transform:rotate(225deg);
+    transition: 0.3s;
+}
+
+
+#topic2 ~ .content {
+    font-family: sans-serif;
+    color:  #ffffff;
+    display: none;
+}
+
+#topic2:checked ~ .content {
+    font-family: sans-serif;
+    color:#ffffff;
+    display: block;
+}
+
+#topic3:checked ~ .toggle-header .arrow {
+    transform:rotate(225deg);
+    transition: 0.3s;
+}
+
+
+#topic3 ~ .content {
+    font-family: sans-serif;
+    color:  #ffffff;
+    display: none;
+}
+
+#topic3:checked ~ .content {
+    font-family: sans-serif;
+    color:#ffffff;
+    display: block;
+}
+#topic4:checked ~ .toggle-header .arrow {
+    transform:rotate(225deg);
+    transition: 0.3s;
+}
+
+
+#topic4 ~ .content {
+    font-family: sans-serif;
+    color:#ffffff;
+    display: none;
+}
+
+#topic4:checked ~ .content {
+    font-family: sans-serif;
+    color:#ffffff;
+    display: block;
+}
+.line{
+    width:650px;
+}
+.how{
+    padding:5px 10px;
+}
+.paragraph{
+    padding:3px 10px;
+}
+.conclusion{
+    padding:10px;
+}
+.list{
+    padding:5px 10px;
+}
+.table{
+    margin:auto;
+    border-radius:15px;
+    width:auto;
+    
+}
+th,td{
+    border: 2px solid #00eaff;
+    border-radius: 10px;
+    padding:10px;
+    text-align: center;
+   
+}
